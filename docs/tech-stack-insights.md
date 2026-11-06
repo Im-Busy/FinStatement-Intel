@@ -3,6 +3,8 @@
 > Extracted from analysis of two reference documents regarding a production financial report information extraction system.
 > **Date:** 2026-05-25
 
+> Public-source review, 2026-11-07: these are research and architecture suggestions from reference documents, not a list of implemented capabilities. The [README](../README.md) describes the public extraction, analysis and reporting paths. Database, dashboard, agent-framework and audit/security proposals below are not certified features of this pipeline.
+
 ---
 
 ## A. Architecture & Tech Stack

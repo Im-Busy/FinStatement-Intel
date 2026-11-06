@@ -2,6 +2,8 @@
 
 Date: 2026-05-27
 
+> Public-source review, 2026-11-07: this dated audit preserves its original service comparisons and project gap table. The public source now includes local PDF, image, DOCX and XLSX routes in `src/extraction/file_router.py`. See the [current README](../README.md#extraction-routes-and-dependencies) for dependencies, fallback behavior and unsupported formats. Provider/model names below are historical research notes, not a verified current service catalog.
+
 ---
 
 ## 1. Financial Statement-Specific Extractors (CFS/IS/BS)

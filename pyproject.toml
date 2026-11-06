@@ -1,7 +1,7 @@
 [project]
 name = "reading-cfs-is-bs"
 version = "0.1.0"
-description = "Financial statement analysis skill and workflow — analyze Cash Flow Statements, Income Statements, and Balance Sheets with ratio computation, trend analysis, red flag detection, and cross-statement validation"
+description = "Financial statement analysis pipeline for SEC EDGAR and local documents, with US GAAP mapping, ratios, trends, red flags, heuristic scoring, and JSON/Markdown/HTML reports"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

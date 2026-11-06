@@ -2,6 +2,8 @@
 
 Date: 2026-05-27
 
+> Public-source review, 2026-11-07: this is the original design proposal. Its missing-feature table, illustrative APIs and desired fallback behavior record the plan at that date. The public source now includes local PDF, image, DOCX and XLSX extraction; it does not implement every proposed route or fallback. Use the [current README](../README.md#extraction-routes-and-dependencies) for the supported CLI and limits. The proposal below remains unchanged as design history.
+
 ---
 
 ## 1. Vision
