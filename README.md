@@ -2,6 +2,8 @@
 
 A Python financial statement analysis pipeline for Cash Flow Statements, Income Statements and Balance Sheets. Extract data from SEC EDGAR or supported local documents, map line items, compute ratios and trends, flag potential issues, and render JSON, Markdown or HTML reports.
 
+The [SEC financial analysis example](examples/sec-financial-analysis/README.md) builds a workbook and notebook from values transcribed from nine original 10-K filings. A rule-based CLI queries the exported data.
+
 The package name remains `reading-cfs-is-bs`. Automated checks and scores support financial review; they do not certify accounting or legal compliance.
 
 ## Features
